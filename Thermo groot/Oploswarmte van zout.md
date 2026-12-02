@@ -6,7 +6,7 @@ jupyter:
       extension: .md
       format_name: markdown
       format_version: '1.3'
-      jupytext_version: 1.19.6
+      jupytext_version: 1.19.7
   kernelspec:
     display_name: Python 3 (ipykernel)
     language: python
@@ -27,14 +27,14 @@ from scipy.optimize import curve_fit
 
 **Namen & studentnummer**
 
--  
-- 
+-  Jan van Deudekom 
+-  Maurits van ...
 
 
 **Titel van het experiment:**  Oploswarmte van zout
 
 
-**Datum:**  
+**Datum:**   2-12-2026
 
 
 **Doel van het experiment:**  
@@ -97,6 +97,7 @@ Waar $\Delta H^e$ de enthalpeverandering in kJ/mol is, $m_s$ de massa van het to
 
 
 ```{solution} ex_zout_1
+1. $\Delta G = \Delta H^e - T \Delta S $
 
 ```
 
