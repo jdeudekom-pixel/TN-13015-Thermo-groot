@@ -28,7 +28,8 @@ from scipy.optimize import curve_fit
 **Namen & studentnummer**
 
 -  Jan van Deudekom 
--  Maurits van ...
+-  Maurits van Dijk
+-  Sep Veefkind
 
 
 **Titel van het experiment:**  Oploswarmte van zout
@@ -138,7 +139,11 @@ $B = -5.775 \times 10^{-7} \degree \mathrm{C^{-2}}$
 ```{solution} ex_zout_2
 1. $R= 100*(1+3.9083 \times 10^{-3}*1+-5.775 \times 10^{-7}) = 100.39077$
 
-$R= 100*(1+3.9083 \times 10^{-3}*1 = 100.39083 $
+    $R= 100*(1+3.9083 \times 10^{-3}*1 = 100.39083 $
+2. $R= 100*(1+100*3.9083 \times 10^{-3}-100*5.775 \times 10^{-7})= 139.077
+
+    $R= 100*(1+100*3.9083 \times 10^{-3}= 139.083
+3.
 ```
 
 ```python
